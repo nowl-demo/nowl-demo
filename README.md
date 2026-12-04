@@ -1,1 +1,3 @@
-test
+# nowl-demo 👾
+
+i like terminals
